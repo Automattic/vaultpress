@@ -7,6 +7,7 @@ All notable changes to this project will be documented in this file.
 This is an alpha version! The changes listed here are not final.
 
 ### Changed
+- Tested up to WordPress 7.2.
 - Update package dependencies.
 - Update the recommended Jetpack bundles in the plugin description.
 - Update TOS links
