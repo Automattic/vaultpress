@@ -11,18 +11,18 @@
     ),
     'versions' => array(
         'automattic/jetpack-autoloader' => array(
-            'pretty_version' => '6.0.4',
+            'pretty_version' => 'v6.0.4',
             'version' => '6.0.4.0',
-            'reference' => 'd9fbb03a030649b570aa7801aa8da76e39f34085',
+            'reference' => 'd7ac81dbe5c7ef4ad32fffe32a584d6b111b2440',
             'type' => 'composer-plugin',
             'install_path' => __DIR__ . '/../automattic/jetpack-autoloader',
             'aliases' => array(),
             'dev_requirement' => false,
         ),
         'automattic/jetpack-logo' => array(
-            'pretty_version' => '4.0.2',
+            'pretty_version' => 'v4.0.2',
             'version' => '4.0.2.0',
-            'reference' => 'd9b9fdb160adfc1d83b0d52e105ef18610f7bc2a',
+            'reference' => 'd4db45b9a3074247ac8be84277aec7728cf32f56',
             'type' => 'jetpack-library',
             'install_path' => __DIR__ . '/../automattic/jetpack-logo',
             'aliases' => array(),
