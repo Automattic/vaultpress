@@ -2,6 +2,10 @@
 
 All notable changes to this project will be documented in this file.
 
+## 5.0.2-alpha - unreleased
+
+This is an alpha version! The changes listed here are not final.
+
 ## 5.0.1 - 2026-12-10
 ### Changed
 - Tested up to WordPress 7.2. [#55960]
