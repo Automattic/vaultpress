@@ -20,9 +20,9 @@
             'dev_requirement' => false,
         ),
         'automattic/jetpack-logo' => array(
-            'pretty_version' => '4.0.3-alpha.1797438042',
-            'version' => '4.0.3.0-alpha1797438042',
-            'reference' => '47830dadb7e39ce5f9713bcd0cccaae6cbed0875',
+            'pretty_version' => '4.0.3',
+            'version' => '4.0.3.0',
+            'reference' => 'd2769012d1e5f264f70553cc761dcda8f325e539',
             'type' => 'jetpack-library',
             'install_path' => __DIR__ . '/../automattic/jetpack-logo',
             'aliases' => array(),
